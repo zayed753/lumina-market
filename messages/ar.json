@@ -1,0 +1,122 @@
+{
+  "common": {
+    "search": "بحث",
+    "searchPlaceholder": "البحث عن المنتجات...",
+    "loading": "جارٍ التحميل...",
+    "error": "حدث خطأ ما",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "back": "رجوع",
+    "next": "التالي",
+    "submit": "إرسال",
+    "close": "إغلاق",
+    "learnMore": "اعرف المزيد",
+    "viewAll": "عرض الكل",
+    "addToCart": "أضف إلى السلة",
+    "buyNow": "اشترِ الآن",
+    "outOfStock": "نفذ من المخزون",
+    "inStock": "متوفر في المخزون",
+    "price": "السعر",
+    "quantity": "الكمية",
+    "total": "الإجمالي",
+    "subtotal": "المجموع الفرعي",
+    "shipping": "الشحن",
+    "tax": "الضريبة",
+    "free": "مجاني",
+    "required": "مطلوب"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "products": "المنتجات",
+    "services": "الخدمات",
+    "cart": "السلة",
+    "account": "الحساب",
+    "orders": "الطلبات",
+    "wishlist": "قائمة الرغبات",
+    "signIn": "تسجيل الدخول",
+    "signOut": "تسجيل الخروج",
+    "adminPanel": "لوحة الإدارة",
+    "sellerDashboard": "لوحة البائع",
+    "deliverTo": "التوصيل إلى",
+    "allCategories": "جميع الفئات"
+  },
+  "auth": {
+    "signIn": "تسجيل الدخول",
+    "signUp": "إنشاء حساب",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "forgotPassword": "هل نسيت كلمة المرور؟",
+    "resetPassword": "إعادة تعيين كلمة المرور",
+    "noAccount": "ليس لديك حساب؟",
+    "hasAccount": "لديك حساب بالفعل؟",
+    "createAccount": "إنشاء حساب"
+  },
+  "cart": {
+    "title": "سلة التسوق",
+    "empty": "سلتك فارغة",
+    "itemAdded": "تمت إضافة المنتج إلى السلة",
+    "itemRemoved": "تمت إزالة المنتج من السلة",
+    "checkout": "متابعة الدفع",
+    "continueShopping": "مواصلة التسوق",
+    "cartUpdated": "تم تحديث السلة"
+  },
+  "product": {
+    "reviews": "التقييمات",
+    "rating": "التقييم",
+    "addToWishlist": "أضف إلى قائمة الرغبات",
+    "removeFromWishlist": "إزالة من قائمة الرغبات",
+    "shareProduct": "مشاركة المنتج",
+    "description": "الوصف",
+    "specifications": "المواصفات",
+    "relatedProducts": "منتجات ذات صلة",
+    "soldBy": "يُباع بواسطة"
+  },
+  "checkout": {
+    "title": "الدفع",
+    "shippingAddress": "عنوان الشحن",
+    "paymentMethod": "طريقة الدفع",
+    "orderSummary": "ملخص الطلب",
+    "placeOrder": "تأكيد الطلب",
+    "orderConfirmed": "تم تأكيد الطلب!",
+    "thankYou": "شكراً لك على شرائك"
+  },
+  "account": {
+    "title": "حسابي",
+    "profile": "الملف الشخصي",
+    "orders": "الطلبات",
+    "addresses": "العناوين",
+    "wishlist": "قائمة الرغبات",
+    "rewards": "المكافآت",
+    "referrals": "الإحالات",
+    "security": "الأمان",
+    "notifications": "الإشعارات"
+  },
+  "accessibility": {
+    "skipToContent": "انتقل إلى المحتوى الرئيسي",
+    "openMenu": "فتح القائمة",
+    "closeMenu": "إغلاق القائمة",
+    "openCart": "فتح السلة",
+    "cartItemCount": "{count} منتجات في السلة",
+    "productImage": "صورة المنتج {name}",
+    "searchResults": "نتائج البحث",
+    "loading": "جارٍ تحميل المحتوى",
+    "languageSelector": "اختر اللغة",
+    "currentLanguage": "اللغة الحالية: {language}"
+  },
+  "language": {
+    "en": "English",
+    "es": "Español",
+    "fr": "Français",
+    "ar": "العربية"
+  },
+  "email": {
+    "orderConfirmation": "تأكيد الطلب — #{orderId}",
+    "orderShipped": "تم شحن طلبك — #{orderId}",
+    "passwordReset": "إعادة تعيين كلمة المرور",
+    "welcomeSubject": "مرحباً بك في متجرنا!",
+    "abandonedCart": "نسيت شيئاً في سلتك",
+    "lowStockAlert": "تنبيه انخفاض المخزون لـ {productName}"
+  }
+}

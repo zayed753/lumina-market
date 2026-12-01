@@ -1,0 +1,122 @@
+{
+  "common": {
+    "search": "Buscar",
+    "searchPlaceholder": "Buscar productos...",
+    "loading": "Cargando...",
+    "error": "Algo salió mal",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "back": "Atrás",
+    "next": "Siguiente",
+    "submit": "Enviar",
+    "close": "Cerrar",
+    "learnMore": "Saber más",
+    "viewAll": "Ver todo",
+    "addToCart": "Agregar al carrito",
+    "buyNow": "Comprar ahora",
+    "outOfStock": "Sin existencias",
+    "inStock": "En existencia",
+    "price": "Precio",
+    "quantity": "Cantidad",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "shipping": "Envío",
+    "tax": "Impuesto",
+    "free": "Gratis",
+    "required": "Requerido"
+  },
+  "nav": {
+    "home": "Inicio",
+    "products": "Productos",
+    "services": "Servicios",
+    "cart": "Carrito",
+    "account": "Cuenta",
+    "orders": "Pedidos",
+    "wishlist": "Lista de deseos",
+    "signIn": "Iniciar sesión",
+    "signOut": "Cerrar sesión",
+    "adminPanel": "Panel de administración",
+    "sellerDashboard": "Panel del vendedor",
+    "deliverTo": "Entregar en",
+    "allCategories": "Todas las categorías"
+  },
+  "auth": {
+    "signIn": "Iniciar sesión",
+    "signUp": "Registrarse",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "forgotPassword": "¿Olvidaste tu contraseña?",
+    "resetPassword": "Restablecer contraseña",
+    "noAccount": "¿No tienes una cuenta?",
+    "hasAccount": "¿Ya tienes una cuenta?",
+    "createAccount": "Crear cuenta"
+  },
+  "cart": {
+    "title": "Carrito de compras",
+    "empty": "Tu carrito está vacío",
+    "itemAdded": "Artículo agregado al carrito",
+    "itemRemoved": "Artículo eliminado del carrito",
+    "checkout": "Proceder al pago",
+    "continueShopping": "Continuar comprando",
+    "cartUpdated": "Carrito actualizado"
+  },
+  "product": {
+    "reviews": "Reseñas",
+    "rating": "Calificación",
+    "addToWishlist": "Agregar a la lista de deseos",
+    "removeFromWishlist": "Quitar de la lista de deseos",
+    "shareProduct": "Compartir producto",
+    "description": "Descripción",
+    "specifications": "Especificaciones",
+    "relatedProducts": "Productos relacionados",
+    "soldBy": "Vendido por"
+  },
+  "checkout": {
+    "title": "Pago",
+    "shippingAddress": "Dirección de envío",
+    "paymentMethod": "Método de pago",
+    "orderSummary": "Resumen del pedido",
+    "placeOrder": "Realizar pedido",
+    "orderConfirmed": "¡Pedido confirmado!",
+    "thankYou": "Gracias por tu compra"
+  },
+  "account": {
+    "title": "Mi cuenta",
+    "profile": "Perfil",
+    "orders": "Pedidos",
+    "addresses": "Direcciones",
+    "wishlist": "Lista de deseos",
+    "rewards": "Recompensas",
+    "referrals": "Referencias",
+    "security": "Seguridad",
+    "notifications": "Notificaciones"
+  },
+  "accessibility": {
+    "skipToContent": "Saltar al contenido principal",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "openCart": "Abrir carrito",
+    "cartItemCount": "{count} artículos en el carrito",
+    "productImage": "Imagen del producto {name}",
+    "searchResults": "Resultados de búsqueda",
+    "loading": "Cargando contenido",
+    "languageSelector": "Seleccionar idioma",
+    "currentLanguage": "Idioma actual: {language}"
+  },
+  "language": {
+    "en": "English",
+    "es": "Español",
+    "fr": "Français",
+    "ar": "العربية"
+  },
+  "email": {
+    "orderConfirmation": "Confirmación de pedido — #{orderId}",
+    "orderShipped": "Tu pedido ha sido enviado — #{orderId}",
+    "passwordReset": "Restablece tu contraseña",
+    "welcomeSubject": "¡Bienvenido a nuestra tienda!",
+    "abandonedCart": "Dejaste algo atrás",
+    "lowStockAlert": "Alerta de bajo nivel de inventario para {productName}"
+  }
+}

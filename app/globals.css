@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #ffffff;
+    --foreground: #171717;
+    color-scheme: light;
+  }
+}
+
+html {
+  color-scheme: light;
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+img, video, svg, table {
+  max-width: 100%;
+}
+
+/* Force dark text on all form inputs regardless of OS theme */
+input,
+textarea,
+select {
+  color: #171717;
+  background-color: #ffffff;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* ─────────────────────────────────────────────
+   RTL (Right-to-Left) layout support — Arabic
+   ───────────────────────────────────────────── */
+[dir='rtl'] {
+  direction: rtl;
+}
+
+[dir='rtl'] .container {
+  direction: rtl;
+}
+
+/* Flip flex-row for RTL so icons/content appear on correct side */
+[dir='rtl'] .flex {
+  direction: rtl;
+}
+
+/* Skip-link: visible on focus for keyboard users */
+.sr-only:focus {
+  position: absolute !important;
+  width: auto !important;
+  height: auto !important;
+  padding: 0.5rem 1rem !important;
+  clip: auto !important;
+  white-space: normal !important;
+  overflow: visible !important;
+}

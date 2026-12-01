@@ -1,0 +1,122 @@
+{
+  "common": {
+    "search": "Rechercher",
+    "searchPlaceholder": "Rechercher des produits...",
+    "loading": "Chargement...",
+    "error": "Une erreur s'est produite",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "back": "Retour",
+    "next": "Suivant",
+    "submit": "Soumettre",
+    "close": "Fermer",
+    "learnMore": "En savoir plus",
+    "viewAll": "Tout voir",
+    "addToCart": "Ajouter au panier",
+    "buyNow": "Acheter maintenant",
+    "outOfStock": "Rupture de stock",
+    "inStock": "En stock",
+    "price": "Prix",
+    "quantity": "Quantité",
+    "total": "Total",
+    "subtotal": "Sous-total",
+    "shipping": "Livraison",
+    "tax": "Taxe",
+    "free": "Gratuit",
+    "required": "Requis"
+  },
+  "nav": {
+    "home": "Accueil",
+    "products": "Produits",
+    "services": "Services",
+    "cart": "Panier",
+    "account": "Compte",
+    "orders": "Commandes",
+    "wishlist": "Liste de souhaits",
+    "signIn": "Se connecter",
+    "signOut": "Se déconnecter",
+    "adminPanel": "Panneau d'administration",
+    "sellerDashboard": "Tableau de bord vendeur",
+    "deliverTo": "Livrer à",
+    "allCategories": "Toutes les catégories"
+  },
+  "auth": {
+    "signIn": "Se connecter",
+    "signUp": "S'inscrire",
+    "email": "Adresse e-mail",
+    "password": "Mot de passe",
+    "forgotPassword": "Mot de passe oublié ?",
+    "resetPassword": "Réinitialiser le mot de passe",
+    "noAccount": "Vous n'avez pas de compte ?",
+    "hasAccount": "Vous avez déjà un compte ?",
+    "createAccount": "Créer un compte"
+  },
+  "cart": {
+    "title": "Panier d'achat",
+    "empty": "Votre panier est vide",
+    "itemAdded": "Article ajouté au panier",
+    "itemRemoved": "Article retiré du panier",
+    "checkout": "Passer à la caisse",
+    "continueShopping": "Continuer vos achats",
+    "cartUpdated": "Panier mis à jour"
+  },
+  "product": {
+    "reviews": "Avis",
+    "rating": "Note",
+    "addToWishlist": "Ajouter à la liste de souhaits",
+    "removeFromWishlist": "Retirer de la liste de souhaits",
+    "shareProduct": "Partager le produit",
+    "description": "Description",
+    "specifications": "Spécifications",
+    "relatedProducts": "Produits associés",
+    "soldBy": "Vendu par"
+  },
+  "checkout": {
+    "title": "Paiement",
+    "shippingAddress": "Adresse de livraison",
+    "paymentMethod": "Mode de paiement",
+    "orderSummary": "Récapitulatif de la commande",
+    "placeOrder": "Passer la commande",
+    "orderConfirmed": "Commande confirmée !",
+    "thankYou": "Merci pour votre achat"
+  },
+  "account": {
+    "title": "Mon compte",
+    "profile": "Profil",
+    "orders": "Commandes",
+    "addresses": "Adresses",
+    "wishlist": "Liste de souhaits",
+    "rewards": "Récompenses",
+    "referrals": "Parrainages",
+    "security": "Sécurité",
+    "notifications": "Notifications"
+  },
+  "accessibility": {
+    "skipToContent": "Passer au contenu principal",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "openCart": "Ouvrir le panier",
+    "cartItemCount": "{count} articles dans le panier",
+    "productImage": "Image du produit {name}",
+    "searchResults": "Résultats de recherche",
+    "loading": "Chargement du contenu",
+    "languageSelector": "Sélectionner la langue",
+    "currentLanguage": "Langue actuelle : {language}"
+  },
+  "language": {
+    "en": "English",
+    "es": "Español",
+    "fr": "Français",
+    "ar": "العربية"
+  },
+  "email": {
+    "orderConfirmation": "Confirmation de commande — #{orderId}",
+    "orderShipped": "Votre commande a été expédiée — #{orderId}",
+    "passwordReset": "Réinitialisez votre mot de passe",
+    "welcomeSubject": "Bienvenue dans notre boutique !",
+    "abandonedCart": "Vous avez oublié quelque chose",
+    "lowStockAlert": "Alerte de stock faible pour {productName}"
+  }
+}
